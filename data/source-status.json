@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T07:45:24.073118Z",
+  "generated_at": "2026-12-23T15:40:15.745891Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
       "item_count": 271,
-      "duration_ms": 3294,
+      "duration_ms": 3095,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 415,
+      "duration_ms": 424,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 30,
-      "duration_ms": 225,
+      "duration_ms": 20,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 471,
+      "duration_ms": 562,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 313,
+      "duration_ms": 629,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 180869,
+      "duration_ms": 181092,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -54,23 +54,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 406,
+      "duration_ms": 384,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3026,
-      "duration_ms": 1552,
+      "item_count": 3027,
+      "duration_ms": 1403,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 69,
-      "duration_ms": 712,
+      "item_count": 72,
+      "duration_ms": 606,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5707,
+      "duration_ms": 5713,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
@@ -86,23 +86,23 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1879,
+      "duration_ms": 1457,
       "error": null
     },
     {
       "site_id": "aihot",
       "site_name": "AI HOT",
-      "ok": true,
-      "item_count": 50,
-      "duration_ms": 2970,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 46841,
+      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed/daily.xml"
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 130,
-      "duration_ms": 1447,
+      "duration_ms": 1409,
       "error": null
     },
     {
@@ -111,7 +111,7 @@
       "ok": true,
       "partial_failures": 2,
       "item_count": 340,
-      "duration_ms": 5100,
+      "duration_ms": 4141,
       "error": "2 feeds failed",
       "feed_count": 7,
       "effective_feed_count": 7,
@@ -121,15 +121,16 @@
       "replaced_feed_count": 0
     }
   ],
-  "successful_sites": 12,
+  "successful_sites": 11,
   "failed_sites": [
     "iris",
-    "aihubtoday"
+    "aihubtoday",
+    "aihot"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 5105,
-  "items_before_topic_filter": 4839,
-  "items_in_24h": 531,
+  "fetched_raw_items": 5059,
+  "items_before_topic_filter": 4986,
+  "items_in_24h": 553,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
@@ -154,7 +155,7 @@
         "effective_feed_url": "https://rss-mstdn.studiofreesia.com/@fashionpress.rss",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 429,
+        "duration_ms": 397,
         "error": "503 Server Error: Service Unavailable for url: https://rss-mstdn.studiofreesia.com/@fashionpress.rss",
         "skipped": false,
         "skip_reason": null,
@@ -169,7 +170,7 @@
         "effective_feed_url": "https://www.jnto.go.jp/en/news/rss.xml",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 874,
+        "duration_ms": 132,
         "error": "403 Client Error: Forbidden for url: https://www.jnto.go.jp/en/news/rss.xml",
         "skipped": false,
         "skip_reason": null,
@@ -184,7 +185,7 @@
         "effective_feed_url": "https://www.japan-guide.com/rss/",
         "ok": true,
         "item_count": 0,
-        "duration_ms": 505,
+        "duration_ms": 417,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -199,7 +200,7 @@
         "effective_feed_url": "https://prtimes.jp/index.rdf",
         "ok": true,
         "item_count": 200,
-        "duration_ms": 311,
+        "duration_ms": 343,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -214,7 +215,7 @@
         "effective_feed_url": "https://tokyocheapo.com/feed",
         "ok": true,
         "item_count": 30,
-        "duration_ms": 413,
+        "duration_ms": 453,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -229,7 +230,7 @@
         "effective_feed_url": "https://tokyoweekender.com/travel/feed",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 1865,
+        "duration_ms": 1787,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -244,7 +245,7 @@
         "effective_feed_url": "https://www.customs.go.jp/english/news.rss",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 703,
+        "duration_ms": 612,
         "error": null,
         "skipped": false,
         "skip_reason": null,
